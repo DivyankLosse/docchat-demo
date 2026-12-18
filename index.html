@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DocChat: answers you can verify</title>
+<meta name="description" content="DocChat finds the passages in your documents that answer a question and shows exactly where they are.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="hero/dusk-wide.webp" media="(min-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="hero/dusk-tall.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght,FLAR,VOLM@100..900,0..100,0..100&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="#top"><img src="mark.svg" alt="" width="34" height="34">DocChat</a><nav><a href="#how">How it works</a></nav></header>
+<main id="top">
+<section class="hero" aria-labelledby="headline">
+  <div class="scene dusk"></div><div class="scene lit" aria-hidden="true"></div>
+  <div class="lead"><h1 id="headline">Every answer starts with your documents.</h1>
+  <p>Ask a question. DocChat finds the passages that answer it and shows you exactly where they are.</p></div>
+  <ol class="found" aria-label="Passages found" hidden></ol>
+  <form class="ask"><p>How many days can I work from home?</p><button>Ask</button></form>
+  <p class="note">Sample handbook. Answers here were written in advance.</p>
+</section>
+
+<section class="story" id="how" aria-label="How DocChat works">
+  <a class="skip" href="#after">Skip the animation</a>
+  <div class="stage">
+    <canvas aria-hidden="true"></canvas><div class="mist" aria-hidden="true"></div>
+    <p class="question" aria-hidden="true">How many days can I work from home?</p>
+    <div class="caption"><p></p><small></small></div>
+    <div class="sheet" inert>
+      <div class="talk"><p class="asked">How many days can I work from home?</p>
+        <p class="answer">You can work remotely for up to three days per week, with manager <span>approval. <button data-n="1" aria-label="Source 1">1</button></span> Your manager reviews the request within two working <span>days. <button data-n="2" aria-label="Source 2">2</button></span> Record it in the team calendar the working day <span>before. <button data-n="3" aria-label="Source 3">3</button></span></p>
+        <p class="label">Sample answer, written in advance. Select a number to see its source.</p></div>
+      <div class="slots" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <ol class="cards" inert></ol><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <ol class="stills"></ol>
+</section>
+<section id="after" class="after" tabindex="-1"><p>This is the opening of DocChat, a document question-and-answer product in development. The handbook, question and answer shown here are fictional samples.</p></section>
+</main>
+<script type="module" src="story.js"></script>
+</body>
+</html>
